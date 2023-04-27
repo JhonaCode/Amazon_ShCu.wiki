@@ -26,6 +26,8 @@ Two dataset were created:
 
 ![](fig/mass_flux_2d_ca_sh.pdf)
 
+[<img src="fig/mass_flux_2d_ca_sh.pdf">]
+
 1.a)specify large scale forcing:
 lsf_inv
 

@@ -1,2 +1,3 @@
 This page is to show the results of the researh of shallow 
-cumulus (ShCu) over the Central Amazon using the GoAmazon data.
+cumulus (ShCu) over the Central Amazon using the GoAmazon data and 
+Lare eddy simulation code. 

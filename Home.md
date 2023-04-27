@@ -28,6 +28,8 @@ Two dataset were created:
 
 [<img src="fig/mass_flux_2d_ca_sh.pdf">]
 
+[<img src="fig/[amazon_Area.png](https://github.com/JhonaCode/Amazon_ShCu/blob/main/fig/amazon_Area.png)">]
+
 1.a)specify large scale forcing:
 lsf_inv
 

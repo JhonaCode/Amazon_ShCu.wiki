@@ -27,6 +27,8 @@ Two dataset were created:
 
 <img src="fig/amazon_Area.png" alt="Alt text" title="Optional title">
 
+![](fig/amazon_Area.png)
+
 1.a)specify large scale forcing:
 lsf_inv
 

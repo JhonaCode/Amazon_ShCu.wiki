@@ -22,7 +22,9 @@ Two dataset were created:
 
 1)Data with  inversion in the potential temperature profile">]
 
-![fig/amazon_Area.png]
+[[fig/amazon_Area.png]]
+
+
 
 
 <img src="fig/amazon_Area.png" alt="Alt text" title="Optional title">
